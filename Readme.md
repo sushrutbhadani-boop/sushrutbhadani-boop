@@ -1,23 +1,3 @@
-ykr-ogfc-iif
-
-Suman kumar
-11:30
-https://sushrutt.vercel.app/
-
-Suman kumar
-12:09
-https://drive.google.com/file/d/1l5onqxpZlLz3OGQ70lKt-PC8owFcZplX/view?usp=drive_link
-
-Suman kumar
-12:28
-7903835951
-12:32
-https://github.com/sushrutbhadani-boop
-Hover over a message to pin it
-keep
-
-Suman kumar
-12:33
 # 👋 Sushrut Kumar Bhadani
 
 <p align="center">
