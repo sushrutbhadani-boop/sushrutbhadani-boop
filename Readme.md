@@ -1,15 +1,13 @@
-# 👋 Sushrut Kumar Bhadani
+# 👋 Hi, I'm Sushrut Kumar Bhadani
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&text=Sushrut%20Kumar%20Bhadani&fontSize=42&color=0:0F2027,50:203A43,100:2C5364&fontColor=ffffff"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1200&center=true&vCenter=true&width=900&lines=Applied+Geology+Student+%7C+IIT+(ISM)+Dhanbad;Geological+Mapping+%7C+GIS+%26+Remote+Sensing;Mineral+Exploration+%7C+Hydrogeology;Python+for+Geoscience;Always+Learning+Something+New"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&pause=1000&center=true&vCenter=true&width=900&lines=Applied+Geology+Student;Geological+Mapping;GIS+%26+Remote+Sensing;Mineral+Exploration;Research+Enthusiast"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sushrutbhadani-boop"><img src="https://img.shields.io/github/followers/sushrutbhadani-boop?style=for-the-badge&logo=github"/></a>
+  <a href="https://github.com/sushrutbhadani-boop">
+    <img src="https://img.shields.io/github/followers/sushrutbhadani-boop?style=for-the-badge&logo=github"/>
+  </a>
   <img src="https://komarev.com/ghpvc/?username=sushrutbhadani-boop&style=for-the-badge"/>
 </p>
 
@@ -17,33 +15,33 @@
 
 ## 🌍 About Me
 
-I am an Applied Geology student at IIT (ISM) Dhanbad with interests in geological mapping, GIS, hydrogeology, mineral exploration, remote sensing, and scientific research.
+🎓 **M.Sc. Tech. Applied Geology** student at **IIT (ISM) Dhanbad**
 
-I enjoy combining field observations with technology to better understand Earth's history and solve practical geological problems.
+I am passionate about understanding Earth's processes through **field geology, GIS, remote sensing, hydrogeology, and mineral exploration**. I enjoy integrating geological observations with modern computational tools to solve real-world geoscience problems.
 
 ---
 
 ## 🚀 Current Focus
 
-- Geological Mapping
-- GIS & Spatial Analysis
-- Mineral Exploration
-- Hydrogeology
-- Python for Geoscience
-- Remote Sensing
-- Scientific Research
+- 🗺 Geological Mapping
+- 🛰 GIS & Spatial Analysis
+- 🌍 Remote Sensing
+- ⛏ Mineral Exploration
+- 💧 Hydrogeology
+- 🐍 Python for Geoscience
+- 📊 Scientific Research
 
 ---
 
 ## 🛠 Tech Stack
 
-### Languages
+### Programming
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,git,github,vscode"/>
 </p>
 
-### Scientific Software
+### Geoscience Software
 
 - QGIS
 - MATLAB
@@ -60,10 +58,9 @@ I enjoy combining field observations with technology to better understand Earth'
 - Hydrogeology
 - Paleontology
 - Mineral Exploration
-- Rare Earth Elements
 - Uranium Exploration
-- GIS
-- Remote Sensing
+- Rare Earth Elements (REE)
+- GIS & Remote Sensing
 
 ---
 
@@ -76,7 +73,7 @@ I enjoy combining field observations with technology to better understand Earth'
 
 ---
 
-## 🔥 Streak
+## 🔥 GitHub Streak
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=sushrutbhadani-boop&theme=tokyonight&hide_border=true"/>
@@ -92,7 +89,7 @@ I enjoy combining field observations with technology to better understand Earth'
 
 ---
 
-## 🏆 GitHub Trophy
+## 🏆 GitHub Trophies
 
 <p align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=sushrutbhadani-boop&theme=algolia&column=4"/>
@@ -104,19 +101,27 @@ I enjoy combining field observations with technology to better understand Earth'
 
 ```text
 School
-   ↓
-B.Sc. Geology
-   ↓
+   │
+   ▼
+B.Sc. (Hons.) Geology
+University of Delhi
+   │
+   ▼
 Field Mapping
-   ↓
+   │
+   ▼
 Research
-   ↓
+   │
+   ▼
 IIT-JAM
-   ↓
-IIT (ISM)
-   ↓
+   │
+   ▼
+IIT (ISM) Dhanbad
+   │
+   ▼
 AMD Internship
-   ↓
+   │
+   ▼
 Applied Geology
 ```
 
@@ -124,18 +129,28 @@ Applied Geology
 
 ## 🌱 Philosophy
 
-> Stay curious. Observe carefully. Learn continuously. Let evidence guide every conclusion.
+> **"Stay curious. Observe carefully. Learn continuously. Let evidence guide every conclusion."**
 
 ---
 
-## 📫 Connect
+## 📫 Connect With Me
 
-- GitHub: https://github.com/sushrutbhadani-boop
-- LinkedIn: Add your profile link
-- Email: Add your email
+<p align="left">
+<a href="https://github.com/sushrutbhadani-boop">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sushrut-bhadani-02307a286/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:your-email@example.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+</p>
 
 ---
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=150&color=0:0F2027,50:203A43,100:2C5364"/>
+<b>Geology is the autobiography of Earth, written in the language of rocks.</b>
 </p>
